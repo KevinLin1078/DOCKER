@@ -1,0 +1,22 @@
+
+
+
+============================== RUN THIS IN TERMINAL ONE ==============================
+
+prefect orion start
+http://127.0.0.1:4200/api
+
+
+============================== RUN THIS IN TERMINAL TWO ==============================
+
+source /home/ubuntu/Desktop/kenv/bin/activate
+cd /home/ubuntu/Desktop/DockerProject/prefect_docker
+prefect deployment build /home/ubuntu/Desktop/DockerProject/prefect_docker/flow.py:first_flow \
+                        -n kevin_flow  \
+                        -q test
+                
+prefect deployment apply first_flow-deployment.yaml  # adds deployment to prefect
+
+prefect agent start -q 'test'                         # allows you to run prefect deployments
+
+

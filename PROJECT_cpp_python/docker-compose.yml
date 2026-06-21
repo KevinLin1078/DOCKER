@@ -1,0 +1,8 @@
+
+
+version: '3'
+services:
+  cpp_tesr:         # --name container name
+    container_name: cpp_tesr_app
+    image: cpp_app:2    #  image name
+    restart: always

@@ -1,0 +1,16 @@
+
+
+version: '3'
+services:
+  kevin_prefect_app:         # --name container name
+    container_name: prefect_app
+    image: prefect:2    #  image name
+    restart: always
+    ports:          # -p ports
+      - 8080:8080
+    environment:              # -e enviorment variables
+      - POKE=pokemon
+    command:
+      - prefect
+      - server
+      - start

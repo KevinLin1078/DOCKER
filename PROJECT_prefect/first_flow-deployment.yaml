@@ -1,0 +1,48 @@
+###
+### A complete description of a Prefect Deployment for flow 'first-flow'
+###
+name: kevin_flow
+description: null
+version: 66819b6b3c0e1ada9e0fcd3ba0612fda
+# The work queue that will handle this deployment's runs
+work_queue_name: test
+work_pool_name: default-agent-pool
+tags: []
+parameters: {}
+schedule: null
+is_schedule_active: true
+infra_overrides: {}
+
+###
+### DO NOT EDIT BELOW THIS LINE
+###
+flow_name: first-flow
+manifest_path: null
+infrastructure:
+  type: process
+  env: {}
+  labels: {}
+  name: null
+  command: null
+  stream_output: true
+  working_dir: null
+  _block_document_id: 6a3df78b-ce5d-4837-9e89-119168bec7aa
+  _block_document_name: anonymous-efaec513-2794-4dd2-9779-1a60bfbc5e0e
+  _is_anonymous: true
+  block_type_slug: process
+  _block_type_slug: process
+storage: null
+path: /home/ubuntu/Desktop/DockerProject/prefect_docker
+entrypoint: flow.py:first_flow
+parameter_openapi_schema:
+  title: Parameters
+  type: object
+  properties:
+    name:
+      title: name
+      position: 0
+      type: string
+  required:
+  - name
+  definitions: null
+timestamp: '2023-09-05T05:36:08.295993+00:00'
